@@ -1,20 +1,11 @@
 {
- "fecha": "2026-12-07",
- "generado": "2026-12-07T19:43-05:00",
+ "fecha": "2026-12-08",
+ "generado": "2026-12-08T17:35-05:00",
  "fuente": "Catálogo online público de cada supermercado (VTEX)",
  "cadenas": {
   "plazavea": {
    "nombre": "Plaza Vea",
    "precios": {
-    "limon": {
-     "precio": 4.0,
-     "unidad": "kilo",
-     "mediana": 4.0,
-     "item": "Limón Ácido x kg",
-     "url": "https://www.plazavea.com.pe/limon-acido-x-k-g-1/p",
-     "oferta": true,
-     "candidatos": 1
-    },
     "tomate": {
      "precio": 6.49,
      "unidad": "kilo",
@@ -25,9 +16,9 @@
      "candidatos": 3
     },
     "cebolla": {
-     "precio": 4.85,
+     "precio": 4.88,
      "unidad": "kilo",
-     "mediana": 4.85,
+     "mediana": 4.88,
      "item": "Cebolla Roja x kg",
      "url": "https://www.plazavea.com.pe/cebolla-roja-x-kg-1/p",
      "oferta": true,
@@ -36,7 +27,7 @@
     "papa-amarilla": {
      "precio": 8.68,
      "unidad": "kilo",
-     "mediana": 9.34,
+     "mediana": 9.79,
      "item": "Papa Amarilla Peruanita x kg",
      "url": "https://www.plazavea.com.pe/papa-amarilla-peruanita-x-k-g-1/p",
      "oferta": true,
@@ -61,9 +52,9 @@
      "candidatos": 1
     },
     "zapallo": {
-     "precio": 5.49,
+     "precio": 5.99,
      "unidad": "kilo",
-     "mediana": 5.49,
+     "mediana": 5.99,
      "item": "Zapallo Macre x kg",
      "url": "https://www.plazavea.com.pe/zapallo-macre-x-k-g-1/p",
      "oferta": false,
@@ -114,32 +105,59 @@
      "oferta": false,
      "candidatos": 1
     },
+    "platano": {
+     "precio": 3.59,
+     "unidad": "kilo",
+     "mediana": 3.59,
+     "item": "Plátano de Seda x kg",
+     "url": "https://www.plazavea.com.pe/platano-de-seda-x-k-g-1/p",
+     "oferta": false,
+     "candidatos": 1
+    },
     "manzana": {
      "precio": 5.79,
      "unidad": "kilo",
-     "mediana": 8.19,
+     "mediana": 8.48,
      "item": "Manzana Delicia x kg",
      "url": "https://www.plazavea.com.pe/manzana-delicia-xk-g-1/p",
      "oferta": false,
-     "candidatos": 4
+     "candidatos": 5
+    },
+    "mandarina": {
+     "precio": 4.99,
+     "unidad": "kilo",
+     "mediana": 4.99,
+     "item": "Mandarina Satsuma Sin Pepa x kg",
+     "url": "https://www.plazavea.com.pe/mandarina-satsuma-sin-pepa-xkg/p",
+     "oferta": false,
+     "candidatos": 1
     },
     "papaya": {
-     "precio": 5.48,
+     "precio": 5.49,
      "unidad": "kilo",
-     "mediana": 5.48,
+     "mediana": 5.49,
      "item": "Papaya x kg",
      "url": "https://www.plazavea.com.pe/papaya/p",
-     "oferta": true,
+     "oferta": false,
      "candidatos": 1
     },
     "pina": {
      "precio": 3.99,
      "unidad": "kilo",
-     "mediana": 4.89,
+     "mediana": 5.29,
      "item": "Piña Hawai x kg",
      "url": "https://www.plazavea.com.pe/pina-hawai-x-k-g-1/p",
      "oferta": false,
      "candidatos": 3
+    },
+    "maracuya": {
+     "precio": 9.48,
+     "unidad": "kilo",
+     "mediana": 9.48,
+     "item": "Maracuyá x kg",
+     "url": "https://www.plazavea.com.pe/maracuya-x-k-g-1/p",
+     "oferta": true,
+     "candidatos": 1
     },
     "pollo": {
      "precio": 8.9,
@@ -180,11 +198,11 @@
     "arroz": {
      "precio": 3.36,
      "unidad": "kilo",
-     "mediana": 4.39,
+     "mediana": 4.3,
      "item": "Arroz Superior BELL'S Bolsa 5Kg",
      "url": "https://www.plazavea.com.pe/arroz-superior-bells-bolas-5kg/p",
      "oferta": false,
-     "candidatos": 22
+     "candidatos": 23
     },
     "lenteja": {
      "precio": 8.2,
@@ -232,13 +250,13 @@
      "candidatos": 35
     },
     "maiz-morado": {
-     "precio": 16.9,
+     "precio": 11.99,
      "unidad": "kilo",
-     "mediana": 16.9,
-     "item": "Maíz Morado Deshidratado GUVA Bolsa 1Kg",
-     "url": "https://www.plazavea.com.pe/maiz-morado-deshidratado-guva-bolsa-1kg-1/p",
+     "mediana": 14.45,
+     "item": "Maíz Morado x kg",
+     "url": "https://www.plazavea.com.pe/maiz-morado-x-k-g-1/p",
      "oferta": false,
-     "candidatos": 1
+     "candidatos": 2
     },
     "azucar": {
      "precio": 3.44,
@@ -278,11 +296,9 @@
     }
    },
    "sin_precio": [
+    "limon",
     "ajo",
-    "platano",
-    "mandarina",
     "naranja",
-    "maracuya",
     "jurel"
    ]
   },
@@ -308,7 +324,7 @@
      "candidatos": 1
     },
     "cebolla": {
-     "precio": 5.89,
+     "precio": 4.89,
      "unidad": "kilo",
      "mediana": 8.45,
      "item": "Cebolla Roja Metro x kg",
@@ -317,13 +333,13 @@
      "candidatos": 3
     },
     "papa-amarilla": {
-     "precio": 6.79,
+     "precio": 5.3,
      "unidad": "kilo",
-     "mediana": 9.89,
-     "item": "Papa Amarilla Peruanita Cocktail x kg",
-     "url": "https://www.metro.pe/papa-amarilla-peruanita-cocktail-x-kg-2-2/p",
+     "mediana": 8.39,
+     "item": "Papa Amarilla Cocktail Comcen 1kg",
+     "url": "https://www.metro.pe/papa-amarilla-cocktail-comcen-1kg-2/p",
      "oferta": false,
-     "candidatos": 2
+     "candidatos": 4
     },
     "papa-blanca": {
      "precio": 1.79,
@@ -346,7 +362,7 @@
     "zapallo": {
      "precio": 5.69,
      "unidad": "kilo",
-     "mediana": 7.79,
+     "mediana": 8.09,
      "item": "Zapallo Macre x kg",
      "url": "https://www.metro.pe/zapallo-macre-x-kg-4050-2/p",
      "oferta": false,
@@ -364,11 +380,11 @@
     "camote": {
      "precio": 2.79,
      "unidad": "kilo",
-     "mediana": 3.79,
+     "mediana": 3.39,
      "item": "Camote Amarillo Especial Metro x kg",
      "url": "https://www.metro.pe/camote-amarillo-especial-metro-x-kg-2/p",
      "oferta": false,
-     "candidatos": 7
+     "candidatos": 6
     },
     "zanahoria": {
      "precio": 9.79,
@@ -391,23 +407,23 @@
     "olluco": {
      "precio": 9.89,
      "unidad": "kilo",
-     "mediana": 10.89,
+     "mediana": 9.94,
      "item": "Olluco Entero x kg",
      "url": "https://www.metro.pe/olluco-entero-x-kg-4033/p",
      "oferta": true,
      "candidatos": 2
     },
     "ajo": {
-     "precio": 16.79,
+     "precio": 9.99,
      "unidad": "kilo",
-     "mediana": 16.79,
+     "mediana": 9.99,
      "item": "Ajos sin Pelar x kg",
      "url": "https://www.metro.pe/ajos-sin-pelar-x-kg-2/p",
-     "oferta": false,
+     "oferta": true,
      "candidatos": 1
     },
     "platano": {
-     "precio": 3.69,
+     "precio": 3.29,
      "unidad": "kilo",
      "mediana": 3.69,
      "item": "Platano de Seda x kg",
@@ -422,15 +438,15 @@
      "item": "Manzana Israel Añawi Metro x kg",
      "url": "https://www.metro.pe/manzana-israel-anawi-metro-x-kg-2/p",
      "oferta": true,
-     "candidatos": 11
+     "candidatos": 10
     },
     "mandarina": {
-     "precio": 5.69,
+     "precio": 5.5,
      "unidad": "kilo",
-     "mediana": 6.29,
-     "item": "Mandarina Costa x kg",
-     "url": "https://www.metro.pe/mandarina-costa-x-kg-95623-2/p",
-     "oferta": false,
+     "mediana": 5.69,
+     "item": "Mandarina La Pecosita Kids 2kg",
+     "url": "https://www.metro.pe/mandarina-la-pecosita-kids-2kg-1022872/p",
+     "oferta": true,
      "candidatos": 3
     },
     "naranja": {
@@ -461,9 +477,9 @@
      "candidatos": 3
     },
     "maracuya": {
-     "precio": 8.99,
+     "precio": 7.99,
      "unidad": "kilo",
-     "mediana": 8.99,
+     "mediana": 7.99,
      "item": "Maracuyá Metro x kg",
      "url": "https://www.metro.pe/maracuya-metro-x-kg-71090-2/p",
      "oferta": true,
@@ -479,12 +495,12 @@
      "candidatos": 1
     },
     "gallina": {
-     "precio": 9.9,
+     "precio": 11.9,
      "unidad": "kilo",
-     "mediana": 9.9,
+     "mediana": 11.9,
      "item": "Gallina Sin Menudencia Sadia x kg",
      "url": "https://www.metro.pe/gallina-sin-menudencia-sadia-x-kg-773633/p",
-     "oferta": true,
+     "oferta": false,
      "candidatos": 1
     },
     "carne": {
@@ -494,12 +510,12 @@
      "item": "Bisteck Bola de Lomo Nacional x kg",
      "url": "https://www.metro.pe/bisteck-bola-de-lomo-nacional-en-bandeja-x-kg-390617-2/p",
      "oferta": true,
-     "candidatos": 6
+     "candidatos": 10
     },
     "huevo": {
      "precio": 7.69,
      "unidad": "kilo",
-     "mediana": 11.59,
+     "mediana": 11.89,
      "item": "Huevos Pardos Metro Bandeja 90 Unid",
      "url": "https://www.metro.pe/huevos-pardos-metro-bandeja-90-unid-2/p",
      "oferta": false,
@@ -509,8 +525,8 @@
      "precio": 3.58,
      "unidad": "kilo",
      "mediana": 4.34,
-     "item": "Arroz Extra Metro 5kg",
-     "url": "https://www.metro.pe/arroz-extra-metro-5kg-391214/p",
+     "item": "Arroz Superior Metro Bolsa 5 kg",
+     "url": "https://www.metro.pe/arroz-superior-metro-bolsa-5-kg-22036-2/p",
      "oferta": false,
      "candidatos": 24
     },
@@ -580,7 +596,7 @@
     "aceite": {
      "precio": 6.3,
      "unidad": "litro",
-     "mediana": 7.67,
+     "mediana": 7.95,
      "item": "Aceite Vegetal de Soya Máxima 5L",
      "url": "https://www.metro.pe/aceite-vegetal-de-soya-maxima-5l-973623-2/p",
      "oferta": false,
@@ -684,6 +700,15 @@
      "oferta": false,
      "candidatos": 4
     },
+    "camote": {
+     "precio": 3.59,
+     "unidad": "kilo",
+     "mediana": 4.19,
+     "item": "Camote Amarillo x kg",
+     "url": "https://www.wong.pe/camote-amarillo-x-kg-4008/p",
+     "oferta": false,
+     "candidatos": 9
+    },
     "zanahoria": {
      "precio": 9.99,
      "unidad": "kilo",
@@ -714,11 +739,11 @@
     "platano": {
      "precio": 4.19,
      "unidad": "kilo",
-     "mediana": 4.84,
+     "mediana": 5.49,
      "item": "Plátano de Seda Wong x kg",
      "url": "https://www.wong.pe/platano-de-seda-wong-x-kg-190507/p",
      "oferta": false,
-     "candidatos": 2
+     "candidatos": 3
     },
     "manzana": {
      "precio": 5.49,
@@ -732,7 +757,7 @@
     "mandarina": {
      "precio": 3.09,
      "unidad": "kilo",
-     "mediana": 6.25,
+     "mediana": 5.79,
      "item": "Mandarina Costa x kg",
      "url": "https://www.wong.pe/mandarina-costa-x-kg-95623/p",
      "oferta": false,
@@ -802,13 +827,13 @@
      "candidatos": 13
     },
     "arroz": {
-     "precio": 3.78,
+     "precio": 3.98,
      "unidad": "kilo",
-     "mediana": 4.7,
-     "item": "Arroz Superior Wong Bolsa 5 Kg",
-     "url": "https://www.wong.pe/arroz-superior-wong-bolsa-5-kg/p",
-     "oferta": false,
-     "candidatos": 17
+     "mediana": 4.75,
+     "item": "Arroz Superior Añejo Faraón Rojo 5kg",
+     "url": "https://www.wong.pe/arroz-superior-anejo-faraon-rojo-5kg-570525/p",
+     "oferta": true,
+     "candidatos": 14
     },
     "lenteja": {
      "precio": 9.0,
@@ -893,7 +918,6 @@
     }
    },
    "sin_precio": [
-    "camote",
     "ajo",
     "pollo",
     "jurel",
