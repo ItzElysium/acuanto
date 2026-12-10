@@ -1,11 +1,20 @@
 {
- "fecha": "2026-12-08",
- "generado": "2026-12-08T17:35-05:00",
+ "fecha": "2026-12-09",
+ "generado": "2026-12-09T20:41-05:00",
  "fuente": "Catálogo online público de cada supermercado (VTEX)",
  "cadenas": {
   "plazavea": {
    "nombre": "Plaza Vea",
    "precios": {
+    "limon": {
+     "precio": 4.0,
+     "unidad": "kilo",
+     "mediana": 4.0,
+     "item": "Limón Ácido x kg",
+     "url": "https://www.plazavea.com.pe/limon-acido-x-k-g-1/p",
+     "oferta": true,
+     "candidatos": 1
+    },
     "tomate": {
      "precio": 6.49,
      "unidad": "kilo",
@@ -180,11 +189,11 @@
     "carne": {
      "precio": 42.9,
      "unidad": "kilo",
-     "mediana": 53.5,
+     "mediana": 49.4,
      "item": "Bisteck EL BUEN CORTE x kg",
      "url": "https://www.plazavea.com.pe/bisteck-el-buen-corte-x-kg-20168641/p",
      "oferta": false,
-     "candidatos": 3
+     "candidatos": 2
     },
     "huevo": {
      "precio": 9.67,
@@ -198,11 +207,11 @@
     "arroz": {
      "precio": 3.36,
      "unidad": "kilo",
-     "mediana": 4.3,
+     "mediana": 4.39,
      "item": "Arroz Superior BELL'S Bolsa 5Kg",
      "url": "https://www.plazavea.com.pe/arroz-superior-bells-bolas-5kg/p",
      "oferta": false,
-     "candidatos": 23
+     "candidatos": 22
     },
     "lenteja": {
      "precio": 8.2,
@@ -243,7 +252,7 @@
     "avena": {
      "precio": 8.9,
      "unidad": "kilo",
-     "mediana": 17.38,
+     "mediana": 17.06,
      "item": "Avena BELL'S Bolsa 1Kg",
      "url": "https://www.plazavea.com.pe/avena-bells-bolsa-1kg/p",
      "oferta": false,
@@ -286,17 +295,16 @@
      "candidatos": 1
     },
     "queso": {
-     "precio": 36.2,
+     "precio": 28.33,
      "unidad": "kilo",
-     "mediana": 36.5,
-     "item": "Queso Fresco SBELT x kg",
-     "url": "https://www.plazavea.com.pe/queso-fresco-sbelt-x-k-g/p",
+     "mediana": 28.33,
+     "item": "Queso Fresco BELL'S Paquete 300g",
+     "url": "https://www.plazavea.com.pe/queso-fresco-bells-paquete-300g/p",
      "oferta": true,
-     "candidatos": 3
+     "candidatos": 1
     }
    },
    "sin_precio": [
-    "limon",
     "ajo",
     "naranja",
     "jurel"
@@ -335,20 +343,20 @@
     "papa-amarilla": {
      "precio": 5.3,
      "unidad": "kilo",
-     "mediana": 8.39,
+     "mediana": 8.24,
      "item": "Papa Amarilla Cocktail Comcen 1kg",
      "url": "https://www.metro.pe/papa-amarilla-cocktail-comcen-1kg-2/p",
      "oferta": false,
      "candidatos": 4
     },
     "papa-blanca": {
-     "precio": 1.79,
+     "precio": 2.79,
      "unidad": "kilo",
-     "mediana": 7.7,
+     "mediana": 5.35,
      "item": "Papa Blanca Cocktail x kg",
      "url": "https://www.metro.pe/papa-blanca-cocktail-x-kg-20795-2/p",
-     "oferta": true,
-     "candidatos": 5
+     "oferta": false,
+     "candidatos": 2
     },
     "aji": {
      "precio": 16.3,
@@ -380,7 +388,7 @@
     "camote": {
      "precio": 2.79,
      "unidad": "kilo",
-     "mediana": 3.39,
+     "mediana": 3.79,
      "item": "Camote Amarillo Especial Metro x kg",
      "url": "https://www.metro.pe/camote-amarillo-especial-metro-x-kg-2/p",
      "oferta": false,
@@ -405,11 +413,11 @@
      "candidatos": 3
     },
     "olluco": {
-     "precio": 9.89,
+     "precio": 9.99,
      "unidad": "kilo",
-     "mediana": 9.94,
-     "item": "Olluco Entero x kg",
-     "url": "https://www.metro.pe/olluco-entero-x-kg-4033/p",
+     "mediana": 11.99,
+     "item": "Olluco Metro x kg",
+     "url": "https://www.metro.pe/olluco-metro-x-kg-2-2/p",
      "oferta": true,
      "candidatos": 2
     },
@@ -438,7 +446,7 @@
      "item": "Manzana Israel Añawi Metro x kg",
      "url": "https://www.metro.pe/manzana-israel-anawi-metro-x-kg-2/p",
      "oferta": true,
-     "candidatos": 10
+     "candidatos": 11
     },
     "mandarina": {
      "precio": 5.5,
@@ -461,7 +469,7 @@
     "papaya": {
      "precio": 5.29,
      "unidad": "kilo",
-     "mediana": 5.89,
+     "mediana": 5.64,
      "item": "Papaya Metro x kg",
      "url": "https://www.metro.pe/papaya-metro-x-kg-2/p",
      "oferta": true,
@@ -486,13 +494,13 @@
      "candidatos": 1
     },
     "pollo": {
-     "precio": 11.7,
+     "precio": 6.9,
      "unidad": "kilo",
-     "mediana": 11.7,
-     "item": "Pollo Entero Sin Menudencia Redondos x kg",
-     "url": "https://www.metro.pe/pollo-entero-sin-menudencia-redondos-x-kg-1016040/p",
-     "oferta": false,
-     "candidatos": 1
+     "mediana": 9.3,
+     "item": "Pollo Entero con Menudencia Metro x kg",
+     "url": "https://www.metro.pe/pollo-entero-con-menudencia-metro-x-kg-26334-2/p",
+     "oferta": true,
+     "candidatos": 2
     },
     "gallina": {
      "precio": 11.9,
@@ -510,7 +518,7 @@
      "item": "Bisteck Bola de Lomo Nacional x kg",
      "url": "https://www.metro.pe/bisteck-bola-de-lomo-nacional-en-bandeja-x-kg-390617-2/p",
      "oferta": true,
-     "candidatos": 10
+     "candidatos": 9
     },
     "huevo": {
      "precio": 7.69,
@@ -521,10 +529,19 @@
      "oferta": false,
      "candidatos": 16
     },
+    "jurel": {
+     "precio": 22.5,
+     "unidad": "kilo",
+     "mediana": 22.5,
+     "item": "Jurel Entero x kg",
+     "url": "https://www.metro.pe/jurel-entero-x-kg-5893/p",
+     "oferta": false,
+     "candidatos": 1
+    },
     "arroz": {
      "precio": 3.58,
      "unidad": "kilo",
-     "mediana": 4.34,
+     "mediana": 4.4,
      "item": "Arroz Superior Metro Bolsa 5 kg",
      "url": "https://www.metro.pe/arroz-superior-metro-bolsa-5-kg-22036-2/p",
      "oferta": false,
@@ -549,27 +566,27 @@
      "candidatos": 1
     },
     "fideos": {
-     "precio": 4.63,
+     "precio": 4.8,
      "unidad": "kilo",
      "mediana": 6.4,
-     "item": "Tallarín Molitalia 950g",
-     "url": "https://www.metro.pe/tallar-n-molitalia-950g-1050101/p",
-     "oferta": true,
+     "item": "Fideo Tallarín Nicolini 1kg",
+     "url": "https://www.metro.pe/fideo-tallarin-nicolini-1kg-962248/p",
+     "oferta": false,
      "candidatos": 7
     },
     "quinua": {
      "precio": 15.25,
      "unidad": "kilo",
-     "mediana": 30.62,
+     "mediana": 30.94,
      "item": "Quinua Máxima 400g",
      "url": "https://www.metro.pe/quinua-m-xima-400g-1067506/p",
      "oferta": false,
-     "candidatos": 17
+     "candidatos": 16
     },
     "avena": {
      "precio": 9.9,
      "unidad": "kilo",
-     "mediana": 17.53,
+     "mediana": 17.27,
      "item": "Avena Tradicional Cuisine & Co 1kg",
      "url": "https://www.metro.pe/hojuelas-de-avena-precocida-cuisine-co-bolsa-1-kg-891743/p",
      "oferta": true,
@@ -596,7 +613,7 @@
     "aceite": {
      "precio": 6.3,
      "unidad": "litro",
-     "mediana": 7.95,
+     "mediana": 7.67,
      "item": "Aceite Vegetal de Soya Máxima 5L",
      "url": "https://www.metro.pe/aceite-vegetal-de-soya-maxima-5l-973623-2/p",
      "oferta": false,
@@ -621,9 +638,7 @@
      "candidatos": 4
     }
    },
-   "sin_precio": [
-    "jurel"
-   ]
+   "sin_precio": []
   },
   "wong": {
    "nombre": "Wong",
@@ -638,12 +653,12 @@
      "candidatos": 2
     },
     "tomate": {
-     "precio": 7.19,
+     "precio": 5.99,
      "unidad": "kilo",
-     "mediana": 7.19,
+     "mediana": 5.99,
      "item": "Tomate Italiano x kg",
      "url": "https://www.wong.pe/tomate-italiano-x-kg-4044/p",
-     "oferta": false,
+     "oferta": true,
      "candidatos": 1
     },
     "cebolla": {
@@ -658,28 +673,28 @@
     "papa-amarilla": {
      "precio": 5.5,
      "unidad": "kilo",
-     "mediana": 7.19,
+     "mediana": 7.99,
      "item": "Papa Amarilla Cocktail Comcen 1kg",
      "url": "https://www.wong.pe/papa-amarilla-cocktail-comcen-1kg-774134-2/p",
      "oferta": false,
      "candidatos": 3
     },
     "papa-blanca": {
-     "precio": 2.79,
+     "precio": 1.59,
      "unidad": "kilo",
      "mediana": 4.6,
      "item": "Papa Blanca Cocktail x kg",
      "url": "https://www.wong.pe/papa-blanca-cocktail-x-kg-20795/p",
-     "oferta": false,
+     "oferta": true,
      "candidatos": 5
     },
     "aji": {
-     "precio": 16.3,
+     "precio": 15.49,
      "unidad": "kilo",
-     "mediana": 18.64,
-     "item": "Ají Amarillo Meza 300g",
-     "url": "https://www.wong.pe/aji-amarillo-meza-300g-1044384/p",
-     "oferta": false,
+     "mediana": 15.89,
+     "item": "Ají Amarillo x kg",
+     "url": "https://www.wong.pe/aji-amarillo-x-kg-3995/p",
+     "oferta": true,
      "candidatos": 2
     },
     "zapallo": {
@@ -692,13 +707,13 @@
      "candidatos": 1
     },
     "choclo": {
-     "precio": 4.9,
+     "precio": 3.7,
      "unidad": "unidad",
      "mediana": 4.9,
-     "item": "Choclo Serrano x unid",
-     "url": "https://www.wong.pe/choclo-serrano-x-unid-117222-2/p",
-     "oferta": false,
-     "candidatos": 4
+     "item": "Choclo Imperial x unid",
+     "url": "https://www.wong.pe/choclo-imperial-x-unid-390334-2-2/p",
+     "oferta": true,
+     "candidatos": 3
     },
     "camote": {
      "precio": 3.59,
@@ -820,11 +835,11 @@
     "huevo": {
      "precio": 9.94,
      "unidad": "kilo",
-     "mediana": 18.33,
+     "mediana": 18.82,
      "item": "Huevos Pardos Wong 30un",
      "url": "https://www.wong.pe/huevos-pardos-wong-30un-1035228/p",
      "oferta": false,
-     "candidatos": 13
+     "candidatos": 14
     },
     "arroz": {
      "precio": 3.98,
@@ -845,7 +860,7 @@
      "candidatos": 9
     },
     "fideos": {
-     "precio": 4.63,
+     "precio": 5.26,
      "unidad": "kilo",
      "mediana": 6.8,
      "item": "Tallarín Molitalia 950g",
@@ -856,20 +871,20 @@
     "quinua": {
      "precio": 15.8,
      "unidad": "kilo",
-     "mediana": 34.17,
+     "mediana": 34.38,
      "item": "Quinua Cuisine & Co 500g",
      "url": "https://www.wong.pe/quinua-cuisine-co-500g-753561/p",
      "oferta": false,
-     "candidatos": 14
+     "candidatos": 16
     },
     "avena": {
      "precio": 9.9,
      "unidad": "kilo",
-     "mediana": 18.6,
+     "mediana": 19.3,
      "item": "Avena Tradicional Cuisine & Co 1kg",
      "url": "https://www.wong.pe/avena-tradicional-cuisine-co-1kg-891743-2/p",
      "oferta": true,
-     "candidatos": 13
+     "candidatos": 14
     },
     "maiz-morado": {
      "precio": 12.99,
@@ -890,13 +905,13 @@
      "candidatos": 10
     },
     "aceite": {
-     "precio": 8.89,
+     "precio": 10.39,
      "unidad": "litro",
-     "mediana": 9.63,
-     "item": "Aceite Vegetal Cuisine & Co 900ml",
-     "url": "https://www.wong.pe/aceite-vegetal-cuisine-co-900ml-786936/p",
+     "mediana": 10.39,
+     "item": "Aceite Vegetal Primor Clásico Botella 1.8L",
+     "url": "https://www.wong.pe/aceite-vegetal-primor-cl-sico-botella-1-8l-929686/p",
      "oferta": false,
-     "candidatos": 3
+     "candidatos": 1
     },
     "leche": {
      "precio": 4.2,
