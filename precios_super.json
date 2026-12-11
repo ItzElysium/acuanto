@@ -1,6 +1,6 @@
 {
- "fecha": "2026-12-09",
- "generado": "2026-12-09T20:41-05:00",
+ "fecha": "2026-12-10",
+ "generado": "2026-12-10T23:38-05:00",
  "fuente": "Catálogo online público de cada supermercado (VTEX)",
  "cadenas": {
   "plazavea": {
@@ -50,15 +50,6 @@
      "url": "https://www.plazavea.com.pe/papa-blanca-cocktail-malla-x-k-g-1/p",
      "oferta": true,
      "candidatos": 4
-    },
-    "aji": {
-     "precio": 16.0,
-     "unidad": "kilo",
-     "mediana": 16.0,
-     "item": "Ají Amarillo Pack x 2 und aprox.",
-     "url": "https://www.plazavea.com.pe/aji-amarillo-pack-x-2-und-aprox/p",
-     "oferta": true,
-     "candidatos": 1
     },
     "zapallo": {
      "precio": 5.99,
@@ -124,13 +115,13 @@
      "candidatos": 1
     },
     "manzana": {
-     "precio": 5.79,
+     "precio": 7.9,
      "unidad": "kilo",
-     "mediana": 8.48,
-     "item": "Manzana Delicia x kg",
-     "url": "https://www.plazavea.com.pe/manzana-delicia-xk-g-1/p",
+     "mediana": 8.58,
+     "item": "Manzana Nacional x kg",
+     "url": "https://www.plazavea.com.pe/manzana-nacional-x-k-g-1/p",
      "oferta": false,
-     "candidatos": 5
+     "candidatos": 4
     },
     "mandarina": {
      "precio": 4.99,
@@ -178,12 +169,12 @@
      "candidatos": 2
     },
     "gallina": {
-     "precio": 7.5,
+     "precio": 9.9,
      "unidad": "kilo",
-     "mediana": 7.5,
+     "mediana": 9.9,
      "item": "Gallina sin Menudencia SADIA x Kg",
      "url": "https://www.plazavea.com.pe/gallina-sin-menudencia-sadia-x-kg-20497844/p",
-     "oferta": true,
+     "oferta": false,
      "candidatos": 1
     },
     "carne": {
@@ -207,11 +198,11 @@
     "arroz": {
      "precio": 3.36,
      "unidad": "kilo",
-     "mediana": 4.39,
+     "mediana": 4.49,
      "item": "Arroz Superior BELL'S Bolsa 5Kg",
      "url": "https://www.plazavea.com.pe/arroz-superior-bells-bolas-5kg/p",
      "oferta": false,
-     "candidatos": 22
+     "candidatos": 21
     },
     "lenteja": {
      "precio": 8.2,
@@ -285,15 +276,6 @@
      "oferta": false,
      "candidatos": 12
     },
-    "leche": {
-     "precio": 3.82,
-     "unidad": "lata",
-     "mediana": 3.82,
-     "item": "Leche Evaporada Entera GLORIA Lata 390g Paquete 6un",
-     "url": "https://www.plazavea.com.pe/leche-evaporada-entera-gloria-lata-390g-paquete-6un-20402648/p",
-     "oferta": true,
-     "candidatos": 1
-    },
     "queso": {
      "precio": 28.33,
      "unidad": "kilo",
@@ -305,18 +287,20 @@
     }
    },
    "sin_precio": [
+    "aji",
     "ajo",
     "naranja",
-    "jurel"
+    "jurel",
+    "leche"
    ]
   },
   "metro": {
    "nombre": "Metro",
    "precios": {
     "limon": {
-     "precio": 3.99,
+     "precio": 3.49,
      "unidad": "kilo",
-     "mediana": 3.99,
+     "mediana": 3.49,
      "item": "Limón x kg",
      "url": "https://www.metro.pe/limon-x-kg-2/p",
      "oferta": true,
@@ -343,25 +327,25 @@
     "papa-amarilla": {
      "precio": 5.3,
      "unidad": "kilo",
-     "mediana": 8.24,
+     "mediana": 9.14,
      "item": "Papa Amarilla Cocktail Comcen 1kg",
      "url": "https://www.metro.pe/papa-amarilla-cocktail-comcen-1kg-2/p",
      "oferta": false,
-     "candidatos": 4
+     "candidatos": 2
     },
     "papa-blanca": {
-     "precio": 2.79,
+     "precio": 2.39,
      "unidad": "kilo",
-     "mediana": 5.35,
+     "mediana": 5.15,
      "item": "Papa Blanca Cocktail x kg",
      "url": "https://www.metro.pe/papa-blanca-cocktail-x-kg-20795-2/p",
-     "oferta": false,
+     "oferta": true,
      "candidatos": 2
     },
     "aji": {
      "precio": 16.3,
      "unidad": "kilo",
-     "mediana": 17.99,
+     "mediana": 20.49,
      "item": "Ají Amarillo Meza 300g",
      "url": "https://www.metro.pe/aji-amarillo-meza-300g-1044384/p",
      "oferta": false,
@@ -392,7 +376,7 @@
      "item": "Camote Amarillo Especial Metro x kg",
      "url": "https://www.metro.pe/camote-amarillo-especial-metro-x-kg-2/p",
      "oferta": false,
-     "candidatos": 6
+     "candidatos": 7
     },
     "zanahoria": {
      "precio": 9.79,
@@ -413,49 +397,49 @@
      "candidatos": 3
     },
     "olluco": {
-     "precio": 9.99,
+     "precio": 13.99,
      "unidad": "kilo",
-     "mediana": 11.99,
-     "item": "Olluco Metro x kg",
-     "url": "https://www.metro.pe/olluco-metro-x-kg-2-2/p",
-     "oferta": true,
+     "mediana": 14.39,
+     "item": "Olluco Entero x kg",
+     "url": "https://www.metro.pe/olluco-entero-x-kg-4033/p",
+     "oferta": false,
      "candidatos": 2
     },
     "ajo": {
-     "precio": 9.99,
+     "precio": 20.79,
      "unidad": "kilo",
-     "mediana": 9.99,
+     "mediana": 20.79,
      "item": "Ajos sin Pelar x kg",
      "url": "https://www.metro.pe/ajos-sin-pelar-x-kg-2/p",
-     "oferta": true,
+     "oferta": false,
      "candidatos": 1
     },
     "platano": {
      "precio": 3.29,
      "unidad": "kilo",
-     "mediana": 3.69,
+     "mediana": 3.89,
      "item": "Platano de Seda x kg",
      "url": "https://www.metro.pe/platano-de-seda-x-kg-2/p",
      "oferta": true,
      "candidatos": 3
     },
     "manzana": {
-     "precio": 3.99,
+     "precio": 4.89,
      "unidad": "kilo",
      "mediana": 8.99,
-     "item": "Manzana Israel Añawi Metro x kg",
-     "url": "https://www.metro.pe/manzana-israel-anawi-metro-x-kg-2/p",
+     "item": "Manzana Rayada Metro x kg",
+     "url": "https://www.metro.pe/manzana-rayada-metro-x-kg-72536/p",
      "oferta": true,
-     "candidatos": 11
+     "candidatos": 10
     },
     "mandarina": {
      "precio": 5.5,
      "unidad": "kilo",
-     "mediana": 5.69,
+     "mediana": 5.89,
      "item": "Mandarina La Pecosita Kids 2kg",
      "url": "https://www.metro.pe/mandarina-la-pecosita-kids-2kg-1022872/p",
      "oferta": true,
-     "candidatos": 3
+     "candidatos": 2
     },
     "naranja": {
      "precio": 4.8,
@@ -485,22 +469,22 @@
      "candidatos": 3
     },
     "maracuya": {
-     "precio": 7.99,
+     "precio": 8.99,
      "unidad": "kilo",
-     "mediana": 7.99,
+     "mediana": 8.99,
      "item": "Maracuyá Metro x kg",
      "url": "https://www.metro.pe/maracuya-metro-x-kg-71090-2/p",
      "oferta": true,
      "candidatos": 1
     },
     "pollo": {
-     "precio": 6.9,
+     "precio": 11.7,
      "unidad": "kilo",
-     "mediana": 9.3,
-     "item": "Pollo Entero con Menudencia Metro x kg",
-     "url": "https://www.metro.pe/pollo-entero-con-menudencia-metro-x-kg-26334-2/p",
-     "oferta": true,
-     "candidatos": 2
+     "mediana": 11.7,
+     "item": "Pollo Entero Sin Menudencia Redondos x kg",
+     "url": "https://www.metro.pe/pollo-entero-sin-menudencia-redondos-x-kg-1016040/p",
+     "oferta": false,
+     "candidatos": 1
     },
     "gallina": {
      "precio": 11.9,
@@ -512,36 +496,27 @@
      "candidatos": 1
     },
     "carne": {
-     "precio": 38.9,
+     "precio": 40.2,
      "unidad": "kilo",
      "mediana": 43.9,
-     "item": "Bisteck Bola de Lomo Nacional x kg",
-     "url": "https://www.metro.pe/bisteck-bola-de-lomo-nacional-en-bandeja-x-kg-390617-2/p",
+     "item": "Bisteck de Tapa Nacional x kg",
+     "url": "https://www.metro.pe/bisteck-de-tapa-nacional-en-bandeja-x-kg-390616-2/p",
      "oferta": true,
-     "candidatos": 9
+     "candidatos": 7
     },
     "huevo": {
-     "precio": 7.69,
+     "precio": 7.39,
      "unidad": "kilo",
-     "mediana": 11.89,
-     "item": "Huevos Pardos Metro Bandeja 90 Unid",
-     "url": "https://www.metro.pe/huevos-pardos-metro-bandeja-90-unid-2/p",
-     "oferta": false,
-     "candidatos": 16
-    },
-    "jurel": {
-     "precio": 22.5,
-     "unidad": "kilo",
-     "mediana": 22.5,
-     "item": "Jurel Entero x kg",
-     "url": "https://www.metro.pe/jurel-entero-x-kg-5893/p",
-     "oferta": false,
-     "candidatos": 1
+     "mediana": 12.11,
+     "item": "Huevos Rosados Avivel 90un",
+     "url": "https://www.metro.pe/huevos-rosados-avivel-90un-1025079/p",
+     "oferta": true,
+     "candidatos": 15
     },
     "arroz": {
      "precio": 3.58,
      "unidad": "kilo",
-     "mediana": 4.4,
+     "mediana": 4.58,
      "item": "Arroz Superior Metro Bolsa 5 kg",
      "url": "https://www.metro.pe/arroz-superior-metro-bolsa-5-kg-22036-2/p",
      "oferta": false,
@@ -550,7 +525,7 @@
     "lenteja": {
      "precio": 8.4,
      "unidad": "kilo",
-     "mediana": 11.0,
+     "mediana": 10.6,
      "item": "Lenteja Bebé Cosecha Andina 500g",
      "url": "https://www.metro.pe/lenteja-beb-cosecha-andina-500g-1047288/p",
      "oferta": true,
@@ -566,12 +541,12 @@
      "candidatos": 1
     },
     "fideos": {
-     "precio": 4.8,
+     "precio": 4.4,
      "unidad": "kilo",
      "mediana": 6.4,
      "item": "Fideo Tallarín Nicolini 1kg",
      "url": "https://www.metro.pe/fideo-tallarin-nicolini-1kg-962248/p",
-     "oferta": false,
+     "oferta": true,
      "candidatos": 7
     },
     "quinua": {
@@ -584,11 +559,11 @@
      "candidatos": 16
     },
     "avena": {
-     "precio": 9.9,
+     "precio": 9.4,
      "unidad": "kilo",
-     "mediana": 17.27,
-     "item": "Avena Tradicional Cuisine & Co 1kg",
-     "url": "https://www.metro.pe/hojuelas-de-avena-precocida-cuisine-co-bolsa-1-kg-891743/p",
+     "mediana": 16.66,
+     "item": "Avena Integral en Hojuelas Grano de Oro 500g",
+     "url": "https://www.metro.pe/avena-integral-grano-de-oro-x-500gr/p",
      "oferta": true,
      "candidatos": 20
     },
@@ -611,21 +586,21 @@
      "candidatos": 12
     },
     "aceite": {
-     "precio": 6.3,
+     "precio": 6.22,
      "unidad": "litro",
-     "mediana": 7.67,
-     "item": "Aceite Vegetal de Soya Máxima 5L",
-     "url": "https://www.metro.pe/aceite-vegetal-de-soya-maxima-5l-973623-2/p",
-     "oferta": false,
+     "mediana": 7.55,
+     "item": "Aceite Vegetal Metro 900ml",
+     "url": "https://www.metro.pe/aceite-vegetal-metro-900ml-1016588/p",
+     "oferta": true,
      "candidatos": 14
     },
     "leche": {
-     "precio": 4.1,
+     "precio": 3.5,
      "unidad": "lata",
-     "mediana": 4.2,
-     "item": "Leche Evaporada Entera Cuisine & Co Lata 410g",
-     "url": "https://www.metro.pe/leche-evaporada-entera-cuisine-co-lata-410g-767256/p",
-     "oferta": false,
+     "mediana": 4.15,
+     "item": "Leche Evaporada Bella Holandesa Lata 405g",
+     "url": "https://www.metro.pe/leche-evaporada-bella-holandesa-lata-405g-1066917/p",
+     "oferta": true,
      "candidatos": 4
     },
     "queso": {
@@ -638,24 +613,26 @@
      "candidatos": 4
     }
    },
-   "sin_precio": []
+   "sin_precio": [
+    "jurel"
+   ]
   },
   "wong": {
    "nombre": "Wong",
    "precios": {
     "limon": {
-     "precio": 4.19,
+     "precio": 2.99,
      "unidad": "kilo",
-     "mediana": 8.59,
+     "mediana": 7.99,
      "item": "Limón x kg",
      "url": "https://www.wong.pe/lim-n-x-kg-4029/p",
      "oferta": true,
      "candidatos": 2
     },
     "tomate": {
-     "precio": 5.99,
+     "precio": 6.69,
      "unidad": "kilo",
-     "mediana": 5.99,
+     "mediana": 6.69,
      "item": "Tomate Italiano x kg",
      "url": "https://www.wong.pe/tomate-italiano-x-kg-4044/p",
      "oferta": true,
@@ -680,7 +657,7 @@
      "candidatos": 3
     },
     "papa-blanca": {
-     "precio": 1.59,
+     "precio": 2.29,
      "unidad": "kilo",
      "mediana": 4.6,
      "item": "Papa Blanca Cocktail x kg",
@@ -707,7 +684,7 @@
      "candidatos": 1
     },
     "choclo": {
-     "precio": 3.7,
+     "precio": 4.4,
      "unidad": "unidad",
      "mediana": 4.9,
      "item": "Choclo Imperial x unid",
@@ -754,11 +731,11 @@
     "platano": {
      "precio": 4.19,
      "unidad": "kilo",
-     "mediana": 5.49,
+     "mediana": 5.34,
      "item": "Plátano de Seda Wong x kg",
      "url": "https://www.wong.pe/platano-de-seda-wong-x-kg-190507/p",
      "oferta": false,
-     "candidatos": 3
+     "candidatos": 2
     },
     "manzana": {
      "precio": 5.49,
@@ -788,9 +765,9 @@
      "candidatos": 1
     },
     "papaya": {
-     "precio": 5.49,
+     "precio": 4.59,
      "unidad": "kilo",
-     "mediana": 6.74,
+     "mediana": 6.29,
      "item": "Papaya x kg",
      "url": "https://www.wong.pe/papaya-x-kg-3936/p",
      "oferta": true,
@@ -824,7 +801,7 @@
      "candidatos": 1
     },
     "carne": {
-     "precio": 39.9,
+     "precio": 41.2,
      "unidad": "kilo",
      "mediana": 49.85,
      "item": "Bisteck de Paleta Nacional x kg",
@@ -835,18 +812,18 @@
     "huevo": {
      "precio": 9.94,
      "unidad": "kilo",
-     "mediana": 18.82,
+     "mediana": 18.33,
      "item": "Huevos Pardos Wong 30un",
      "url": "https://www.wong.pe/huevos-pardos-wong-30un-1035228/p",
      "oferta": false,
-     "candidatos": 14
+     "candidatos": 13
     },
     "arroz": {
-     "precio": 3.98,
+     "precio": 3.7,
      "unidad": "kilo",
-     "mediana": 4.75,
-     "item": "Arroz Superior Añejo Faraón Rojo 5kg",
-     "url": "https://www.wong.pe/arroz-superior-anejo-faraon-rojo-5kg-570525/p",
+     "mediana": 4.79,
+     "item": "Arroz Superior Paisana 5kg",
+     "url": "https://www.wong.pe/arroz-superior-paisana-5kg-576339/p",
      "oferta": true,
      "candidatos": 14
     },
@@ -860,7 +837,7 @@
      "candidatos": 9
     },
     "fideos": {
-     "precio": 5.26,
+     "precio": 5.16,
      "unidad": "kilo",
      "mediana": 6.8,
      "item": "Tallarín Molitalia 950g",
@@ -871,7 +848,7 @@
     "quinua": {
      "precio": 15.8,
      "unidad": "kilo",
-     "mediana": 34.38,
+     "mediana": 34.17,
      "item": "Quinua Cuisine & Co 500g",
      "url": "https://www.wong.pe/quinua-cuisine-co-500g-753561/p",
      "oferta": false,
@@ -880,7 +857,7 @@
     "avena": {
      "precio": 9.9,
      "unidad": "kilo",
-     "mediana": 19.3,
+     "mediana": 16.66,
      "item": "Avena Tradicional Cuisine & Co 1kg",
      "url": "https://www.wong.pe/avena-tradicional-cuisine-co-1kg-891743-2/p",
      "oferta": true,
@@ -905,21 +882,21 @@
      "candidatos": 10
     },
     "aceite": {
-     "precio": 10.39,
+     "precio": 8.89,
      "unidad": "litro",
-     "mediana": 10.39,
-     "item": "Aceite Vegetal Primor Clásico Botella 1.8L",
-     "url": "https://www.wong.pe/aceite-vegetal-primor-cl-sico-botella-1-8l-929686/p",
+     "mediana": 9.63,
+     "item": "Aceite Vegetal Cuisine & Co 900ml",
+     "url": "https://www.wong.pe/aceite-vegetal-cuisine-co-900ml-786936/p",
      "oferta": false,
-     "candidatos": 1
+     "candidatos": 3
     },
     "leche": {
-     "precio": 4.2,
+     "precio": 3.5,
      "unidad": "lata",
-     "mediana": 4.45,
-     "item": "Leche Evaporada Light Cuisine & Co Lata 410g",
-     "url": "https://www.wong.pe/leche-evaporada-light-cuisine-co-lata-410g-767257/p",
-     "oferta": false,
+     "mediana": 3.85,
+     "item": "Leche Evaporada Bella Holandesa Lata 405g",
+     "url": "https://www.wong.pe/leche-evaporada-bella-holandesa-lata-405g-1066917/p",
+     "oferta": true,
      "candidatos": 2
     },
     "queso": {
