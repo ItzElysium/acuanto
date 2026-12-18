@@ -1,6 +1,6 @@
 {
- "fecha": "2026-12-17",
- "generado": "2026-12-17T12:18-05:00",
+ "fecha": "2026-12-18",
+ "generado": "2026-12-18T11:53-05:00",
  "fuente": "Catálogo online público de cada supermercado (VTEX)",
  "cadenas": {
   "plazavea": {
@@ -16,21 +16,21 @@
      "candidatos": 1
     },
     "tomate": {
-     "precio": 6.5,
+     "precio": 6.48,
      "unidad": "kilo",
-     "mediana": 6.69,
-     "item": "Tomate Redondo x kg",
-     "url": "https://www.plazavea.com.pe/tomate-redondo-x-k-g-1/p",
-     "oferta": false,
+     "mediana": 6.5,
+     "item": "Tomate Italiano x kg",
+     "url": "https://www.plazavea.com.pe/tomate-italiano-xk-g-1/p",
+     "oferta": true,
      "candidatos": 3
     },
     "cebolla": {
-     "precio": 5.59,
+     "precio": 4.28,
      "unidad": "kilo",
-     "mediana": 5.59,
+     "mediana": 4.28,
      "item": "Cebolla Roja x kg",
      "url": "https://www.plazavea.com.pe/cebolla-roja-x-kg-1/p",
-     "oferta": false,
+     "oferta": true,
      "candidatos": 1
     },
     "papa-amarilla": {
@@ -43,12 +43,12 @@
      "candidatos": 2
     },
     "papa-blanca": {
-     "precio": 2.59,
+     "precio": 2.4,
      "unidad": "kilo",
-     "mediana": 5.49,
+     "mediana": 4.5,
      "item": "Papa Blanca Cocktail Malla x kg",
      "url": "https://www.plazavea.com.pe/papa-blanca-cocktail-malla-x-k-g-1/p",
-     "oferta": false,
+     "oferta": true,
      "candidatos": 4
     },
     "zapallo": {
@@ -115,12 +115,12 @@
      "candidatos": 1
     },
     "manzana": {
-     "precio": 5.9,
+     "precio": 5.8,
      "unidad": "kilo",
-     "mediana": 8.99,
+     "mediana": 7.76,
      "item": "Manzana Delicia x kg",
      "url": "https://www.plazavea.com.pe/manzana-delicia-xk-g-1/p",
-     "oferta": false,
+     "oferta": true,
      "candidatos": 5
     },
     "mandarina": {
@@ -144,7 +144,7 @@
     "pina": {
      "precio": 4.69,
      "unidad": "kilo",
-     "mediana": 5.49,
+     "mediana": 5.0,
      "item": "Piña Hawai x kg",
      "url": "https://www.plazavea.com.pe/pina-hawai-x-k-g-1/p",
      "oferta": false,
@@ -169,12 +169,12 @@
      "candidatos": 2
     },
     "gallina": {
-     "precio": 9.9,
+     "precio": 7.5,
      "unidad": "kilo",
-     "mediana": 9.9,
+     "mediana": 7.5,
      "item": "Gallina sin Menudencia SADIA x Kg",
      "url": "https://www.plazavea.com.pe/gallina-sin-menudencia-sadia-x-kg-20497844/p",
-     "oferta": false,
+     "oferta": true,
      "candidatos": 1
     },
     "carne": {
@@ -187,18 +187,18 @@
      "candidatos": 2
     },
     "huevo": {
-     "precio": 9.83,
+     "precio": 9.72,
      "unidad": "kilo",
      "mediana": 13.52,
-     "item": "Huevos Pardos BELL'S Bandeja 30un",
-     "url": "https://www.plazavea.com.pe/huevos-pardos-bells-bandeja-30un-20353008/p",
-     "oferta": false,
+     "item": "Huevos Pardos LA CALERA Paquete 30un",
+     "url": "https://www.plazavea.com.pe/huevos-pardos-la-calera-paquete-30un-20138032/p",
+     "oferta": true,
      "candidatos": 13
     },
     "arroz": {
-     "precio": 3.28,
+     "precio": 3.36,
      "unidad": "kilo",
-     "mediana": 4.38,
+     "mediana": 4.3,
      "item": "Arroz Superior BELL'S Bolsa 5Kg",
      "url": "https://www.plazavea.com.pe/arroz-superior-bells-bolas-5kg/p",
      "oferta": false,
@@ -207,7 +207,7 @@
     "lenteja": {
      "precio": 8.4,
      "unidad": "kilo",
-     "mediana": 12.4,
+     "mediana": 12.2,
      "item": "Lenteja Bebé BELL'S Bolsa 500g",
      "url": "https://www.plazavea.com.pe/lenteja-bebe-bells-bolsa-500g-20220358/p",
      "oferta": false,
@@ -216,20 +216,20 @@
     "frejol": {
      "precio": 11.2,
      "unidad": "kilo",
-     "mediana": 18.4,
+     "mediana": 18.2,
      "item": "Frejol Panamito VALLENORTE Bolsa 500g",
      "url": "https://www.plazavea.com.pe/frejol-panamito-vallenorte-bolsa-500g/p",
      "oferta": false,
      "candidatos": 3
     },
     "fideos": {
-     "precio": 4.2,
+     "precio": 4.1,
      "unidad": "kilo",
-     "mediana": 6.2,
+     "mediana": 5.6,
      "item": "Fideos NICOLINI Tallarín Grueso Bolsa 1kg",
      "url": "https://www.plazavea.com.pe/fideo-tallarin-grueso-nicolini-bolsa-1kg/p",
-     "oferta": false,
-     "candidatos": 15
+     "oferta": true,
+     "candidatos": 16
     },
     "quinua": {
      "precio": 14.4,
@@ -241,12 +241,12 @@
      "candidatos": 11
     },
     "avena": {
-     "precio": 10.26,
+     "precio": 9.19,
      "unidad": "kilo",
-     "mediana": 18.0,
-     "item": "Avena Precocida BELL'S Bolsa 380g",
-     "url": "https://www.plazavea.com.pe/avena-precocida-bells-bolsa-380g/p",
-     "oferta": false,
+     "mediana": 16.41,
+     "item": "Avena GRANO DE ORO Hojuelas Precocidas Bolsa 370g",
+     "url": "https://www.plazavea.com.pe/avena-grano-de-oro-hojuelas-precocidas-bolsa-370g/p",
+     "oferta": true,
      "candidatos": 35
     },
     "maiz-morado": {
@@ -259,18 +259,18 @@
      "candidatos": 2
     },
     "azucar": {
-     "precio": 3.58,
+     "precio": 3.46,
      "unidad": "kilo",
-     "mediana": 4.2,
+     "mediana": 4.38,
      "item": "Azúcar Rubia BELL'S Bolsa 5Kg",
      "url": "https://www.plazavea.com.pe/azucar-rubia-bells-bolsa-5kg-20198553/p",
-     "oferta": false,
-     "candidatos": 7
+     "oferta": true,
+     "candidatos": 8
     },
     "aceite": {
      "precio": 6.3,
      "unidad": "litro",
-     "mediana": 8.61,
+     "mediana": 8.57,
      "item": "Aceite Vegetal BELL'S Galonera 5L",
      "url": "https://www.plazavea.com.pe/aceite-vegetal-bells-galonera-5l-20193771/p",
      "oferta": false,
@@ -288,7 +288,7 @@
     "queso": {
      "precio": 33.2,
      "unidad": "kilo",
-     "mediana": 40.95,
+     "mediana": 40.45,
      "item": "Queso Fresco BONLÉ x kg",
      "url": "https://www.plazavea.com.pe/queso-fresco-bonle-x-k-g/p",
      "oferta": true,
@@ -306,11 +306,11 @@
    "nombre": "Metro",
    "precios": {
     "limon": {
-     "precio": 4.29,
+     "precio": 5.49,
      "unidad": "kilo",
-     "mediana": 4.29,
-     "item": "Limón x kg",
-     "url": "https://www.metro.pe/limon-x-kg-2/p",
+     "mediana": 5.74,
+     "item": "Limón Sutil x kg",
+     "url": "https://www.metro.pe/lim-n-sutil-x-kg-152410-2/p",
      "oferta": false,
      "candidatos": 2
     },
@@ -324,13 +324,22 @@
      "candidatos": 1
     },
     "cebolla": {
-     "precio": 4.99,
+     "precio": 5.99,
      "unidad": "kilo",
      "mediana": 8.45,
      "item": "Cebolla Roja Metro x kg",
      "url": "https://www.metro.pe/cebolla-roja-metro-x-kg-3/p",
      "oferta": false,
      "candidatos": 3
+    },
+    "papa-amarilla": {
+     "precio": 5.4,
+     "unidad": "kilo",
+     "mediana": 5.4,
+     "item": "Papa Amarilla Cocktail Comcen 1kg",
+     "url": "https://www.metro.pe/papa-amarilla-cocktail-comcen-1kg-2/p",
+     "oferta": false,
+     "candidatos": 1
     },
     "papa-blanca": {
      "precio": 3.49,
@@ -344,7 +353,7 @@
     "aji": {
      "precio": 16.63,
      "unidad": "kilo",
-     "mediana": 16.99,
+     "mediana": 20.49,
      "item": "Ají Amarillo Meza 300g",
      "url": "https://www.metro.pe/aji-amarillo-meza-300g-1044384/p",
      "oferta": false,
@@ -378,27 +387,27 @@
      "candidatos": 7
     },
     "zanahoria": {
-     "precio": 9.79,
+     "precio": 6.99,
      "unidad": "kilo",
-     "mediana": 9.89,
+     "mediana": 8.49,
      "item": "Zanahoria Especial x kg",
      "url": "https://www.metro.pe/zanahoria-especial-x-kg-2-2/p",
-     "oferta": false,
+     "oferta": true,
      "candidatos": 2
     },
     "arveja": {
-     "precio": 16.25,
+     "precio": 14.99,
      "unidad": "kilo",
-     "mediana": 16.79,
-     "item": "Arveja Precocida Practifood 400g",
-     "url": "https://www.metro.pe/arveja-precocida-practifood-400g-1063147/p",
+     "mediana": 16.25,
+     "item": "Arveja x kg",
+     "url": "https://www.metro.pe/arveja-x-kg-154-2/p",
      "oferta": true,
      "candidatos": 3
     },
     "olluco": {
      "precio": 8.99,
      "unidad": "kilo",
-     "mediana": 11.49,
+     "mediana": 11.99,
      "item": "Olluco Metro x kg",
      "url": "https://www.metro.pe/olluco-metro-x-kg-2-2/p",
      "oferta": true,
@@ -429,15 +438,15 @@
      "item": "Manzana Rayada Metro x kg",
      "url": "https://www.metro.pe/manzana-rayada-metro-x-kg-72536/p",
      "oferta": true,
-     "candidatos": 10
+     "candidatos": 8
     },
     "mandarina": {
-     "precio": 5.29,
+     "precio": 6.29,
      "unidad": "kilo",
-     "mediana": 5.89,
+     "mediana": 6.39,
      "item": "Mandarina sin Pepa Metro x kg",
      "url": "https://www.metro.pe/mandarina-sin-pepa-metro-x-kg-73245-2/p",
-     "oferta": true,
+     "oferta": false,
      "candidatos": 2
     },
     "naranja": {
@@ -452,7 +461,7 @@
     "papaya": {
      "precio": 5.49,
      "unidad": "kilo",
-     "mediana": 5.99,
+     "mediana": 6.24,
      "item": "Papaya Metro x kg",
      "url": "https://www.metro.pe/papaya-metro-x-kg-2/p",
      "oferta": false,
@@ -501,7 +510,7 @@
      "item": "Bisteck de Tapa Nacional x kg",
      "url": "https://www.metro.pe/bisteck-de-tapa-nacional-en-bandeja-x-kg-390616-2/p",
      "oferta": false,
-     "candidatos": 11
+     "candidatos": 9
     },
     "huevo": {
      "precio": 7.2,
@@ -513,18 +522,18 @@
      "candidatos": 15
     },
     "jurel": {
-     "precio": 26.9,
+     "precio": 9.9,
      "unidad": "kilo",
-     "mediana": 26.9,
+     "mediana": 9.9,
      "item": "Jurel Entero x kg",
      "url": "https://www.metro.pe/jurel-entero-x-kg-5893/p",
-     "oferta": false,
+     "oferta": true,
      "candidatos": 1
     },
     "arroz": {
-     "precio": 3.5,
+     "precio": 3.54,
      "unidad": "kilo",
-     "mediana": 4.5,
+     "mediana": 4.58,
      "item": "Arroz Extra Metro 5kg",
      "url": "https://www.metro.pe/arroz-extra-metro-5kg-391214/p",
      "oferta": false,
@@ -567,13 +576,13 @@
      "candidatos": 16
     },
     "avena": {
-     "precio": 9.6,
+     "precio": 9.4,
      "unidad": "kilo",
-     "mediana": 17.0,
-     "item": "Avena Grano de Oro 500g",
-     "url": "https://www.metro.pe/avena-grano-de-oro-x-500gr/p",
+     "mediana": 16.66,
+     "item": "Avena Integral en Hojuelas Grano de Oro 500g",
+     "url": "https://www.metro.pe/avena-integral-grano-de-oro-x-500gr/p",
      "oferta": true,
-     "candidatos": 19
+     "candidatos": 20
     },
     "maiz-morado": {
      "precio": 17.79,
@@ -612,18 +621,16 @@
      "candidatos": 4
     },
     "queso": {
-     "precio": 39.9,
+     "precio": 41.9,
      "unidad": "kilo",
-     "mediana": 42.0,
-     "item": "Queso Fresco Gloria x kg",
-     "url": "https://www.metro.pe/queso-fresco-gloria-x-kg-495730/p",
+     "mediana": 45.45,
+     "item": "Queso Fresco Laive x kg",
+     "url": "https://www.metro.pe/queso-fresco-laive-x-kg-903364-2/p",
      "oferta": false,
-     "candidatos": 5
+     "candidatos": 4
     }
    },
-   "sin_precio": [
-    "papa-amarilla"
-   ]
+   "sin_precio": []
   },
   "wong": {
    "nombre": "Wong",
@@ -655,13 +662,22 @@
      "oferta": false,
      "candidatos": 3
     },
+    "papa-amarilla": {
+     "precio": 5.4,
+     "unidad": "kilo",
+     "mediana": 7.99,
+     "item": "Papa Amarilla Cocktail Comcen 1kg",
+     "url": "https://www.wong.pe/papa-amarilla-cocktail-comcen-1kg-774134-2/p",
+     "oferta": false,
+     "candidatos": 3
+    },
     "papa-blanca": {
-     "precio": 3.69,
+     "precio": 2.49,
      "unidad": "kilo",
      "mediana": 7.45,
      "item": "Papa Blanca Cocktail x kg",
      "url": "https://www.wong.pe/papa-blanca-cocktail-x-kg-20795/p",
-     "oferta": false,
+     "oferta": true,
      "candidatos": 4
     },
     "aji": {
@@ -694,11 +710,11 @@
     "camote": {
      "precio": 3.59,
      "unidad": "kilo",
-     "mediana": 4.19,
+     "mediana": 4.09,
      "item": "Camote Amarillo x kg",
      "url": "https://www.wong.pe/camote-amarillo-x-kg-4008/p",
      "oferta": false,
-     "candidatos": 7
+     "candidatos": 8
     },
     "zanahoria": {
      "precio": 9.99,
@@ -737,21 +753,21 @@
      "candidatos": 2
     },
     "manzana": {
-     "precio": 5.39,
+     "precio": 5.49,
      "unidad": "kilo",
      "mediana": 9.49,
-     "item": "Manzana Israel x kg",
-     "url": "https://www.wong.pe/manzana-israel-x-kg-3920/p",
+     "item": "Manzana Rayada Wong x kg",
+     "url": "https://www.wong.pe/manzana-rayada-wong-x-kg-3922/p",
      "oferta": true,
      "candidatos": 9
     },
     "mandarina": {
-     "precio": 3.09,
+     "precio": 4.99,
      "unidad": "kilo",
-     "mediana": 6.5,
-     "item": "Mandarina Costa x kg",
-     "url": "https://www.wong.pe/mandarina-costa-x-kg-95623/p",
-     "oferta": false,
+     "mediana": 5.99,
+     "item": "Mandarina sin Pepa Wong x kg",
+     "url": "https://www.wong.pe/mandarina-sin-pepa-wong-x-kg-3916/p",
+     "oferta": true,
      "candidatos": 5
     },
     "naranja": {
@@ -802,7 +818,7 @@
     "carne": {
      "precio": 44.9,
      "unidad": "kilo",
-     "mediana": 53.55,
+     "mediana": 58.4,
      "item": "Bisteck de Tapa Nacional x kg",
      "url": "https://www.wong.pe/bisteck-de-tapa-nacional-x-kg-109113-2/p",
      "oferta": false,
@@ -816,6 +832,15 @@
      "url": "https://www.wong.pe/huevos-pardos-wong-30un-1035228/p",
      "oferta": false,
      "candidatos": 12
+    },
+    "jurel": {
+     "precio": 27.9,
+     "unidad": "kilo",
+     "mediana": 27.9,
+     "item": "Jurel Entero x kg",
+     "url": "https://www.wong.pe/jurel-entero-x-kg-5893/p",
+     "oferta": false,
+     "candidatos": 1
     },
     "arroz": {
      "precio": 3.7,
@@ -909,10 +934,8 @@
     }
    },
    "sin_precio": [
-    "papa-amarilla",
     "ajo",
     "pollo",
-    "jurel",
     "frejol"
    ]
   }
