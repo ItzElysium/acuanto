@@ -22,9 +22,6 @@ concurrency:
 jobs:
   publicar:
     runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deploy.outputs.page_url }}
     steps:
       - uses: actions/checkout@v5
 
@@ -80,5 +77,24 @@ jobs:
       - uses: actions/upload-pages-artifact@v5
         with:
           path: .
+
+  # La publicación va en un trabajo aparte, como en el ejemplo oficial de GitHub Pages: si va pegada a la subida,
+  # a veces GitHub aún no registra el paquete y falla con "No artifacts named github-pages were found".
+  desplegar:
+    needs: publicar
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url || steps.deploy2.outputs.page_url }}
+    steps:
       - id: deploy
+        uses: actions/deploy-pages@v5
+        continue-on-error: true
+
+      # Un segundo intento, un minuto después, por si el paquete aún no aparecía.
+      - name: Esperar antes de reintentar
+        if: steps.deploy.outcome == 'failure'
+        run: sleep 60
+      - id: deploy2
+        if: steps.deploy.outcome == 'failure'
         uses: actions/deploy-pages@v5
