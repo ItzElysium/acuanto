@@ -1,6 +1,6 @@
 {
- "fecha": "2026-12-19",
- "generado": "2026-12-19T11:00-05:00",
+ "fecha": "2026-12-20",
+ "generado": "2026-12-20T11:17-05:00",
  "fuente": "Catálogo online público de cada supermercado (VTEX)",
  "cadenas": {
   "plazavea": {
@@ -180,11 +180,11 @@
     "carne": {
      "precio": 42.9,
      "unidad": "kilo",
-     "mediana": 49.4,
+     "mediana": 53.5,
      "item": "Bisteck EL BUEN CORTE x kg",
      "url": "https://www.plazavea.com.pe/bisteck-el-buen-corte-x-kg-20168641/p",
      "oferta": false,
-     "candidatos": 2
+     "candidatos": 3
     },
     "huevo": {
      "precio": 9.72,
@@ -202,7 +202,7 @@
      "item": "Arroz Superior BELL'S Bolsa 5Kg",
      "url": "https://www.plazavea.com.pe/arroz-superior-bells-bolas-5kg/p",
      "oferta": false,
-     "candidatos": 23
+     "candidatos": 22
     },
     "lenteja": {
      "precio": 8.4,
@@ -225,11 +225,11 @@
     "fideos": {
      "precio": 4.1,
      "unidad": "kilo",
-     "mediana": 5.6,
+     "mediana": 5.0,
      "item": "Fideos NICOLINI Tallarín Grueso Bolsa 1kg",
      "url": "https://www.plazavea.com.pe/fideo-tallarin-grueso-nicolini-bolsa-1kg/p",
      "oferta": true,
-     "candidatos": 16
+     "candidatos": 15
     },
     "quinua": {
      "precio": 14.4,
@@ -342,12 +342,12 @@
      "candidatos": 1
     },
     "papa-blanca": {
-     "precio": 2.69,
+     "precio": 3.69,
      "unidad": "kilo",
      "mediana": 4.89,
      "item": "Papa Blanca Cocktail x kg",
      "url": "https://www.metro.pe/papa-blanca-cocktail-x-kg-20795-2/p",
-     "oferta": true,
+     "oferta": false,
      "candidatos": 3
     },
     "aji": {
@@ -378,11 +378,11 @@
      "candidatos": 2
     },
     "camote": {
-     "precio": 2.79,
+     "precio": 2.39,
      "unidad": "kilo",
      "mediana": 3.79,
-     "item": "Camote Morado Metro x kg",
-     "url": "https://www.metro.pe/camote-morado-metro-x-kg-2/p",
+     "item": "Camote Amarillo Metro x kg",
+     "url": "https://www.metro.pe/camote-amarillo-metro-x-kg-108-2/p",
      "oferta": true,
      "candidatos": 7
     },
@@ -423,11 +423,11 @@
      "candidatos": 1
     },
     "platano": {
-     "precio": 3.39,
+     "precio": 2.89,
      "unidad": "kilo",
      "mediana": 3.39,
-     "item": "Platano de Seda x kg",
-     "url": "https://www.metro.pe/platano-de-seda-x-kg-2/p",
+     "item": "Plátano de Seda Metro x kg",
+     "url": "https://www.metro.pe/platano-de-seda-metro-x-kg-2-2/p",
      "oferta": true,
      "candidatos": 3
     },
@@ -450,18 +450,18 @@
      "candidatos": 2
     },
     "naranja": {
-     "precio": 4.8,
+     "precio": 4.2,
      "unidad": "kilo",
-     "mediana": 4.8,
+     "mediana": 4.2,
      "item": "Naranja Selva Malla 5kg",
      "url": "https://www.metro.pe/naranja-selva-malla-5kg-969553/p",
-     "oferta": false,
+     "oferta": true,
      "candidatos": 1
     },
     "papaya": {
      "precio": 5.49,
      "unidad": "kilo",
-     "mediana": 6.49,
+     "mediana": 5.99,
      "item": "Papaya Metro x kg",
      "url": "https://www.metro.pe/papaya-metro-x-kg-2/p",
      "oferta": false,
@@ -485,15 +485,6 @@
      "oferta": true,
      "candidatos": 1
     },
-    "pollo": {
-     "precio": 8.9,
-     "unidad": "kilo",
-     "mediana": 10.3,
-     "item": "Pollo Entero con Menudencia Metro x kg",
-     "url": "https://www.metro.pe/pollo-entero-con-menudencia-metro-x-kg-26334-2/p",
-     "oferta": false,
-     "candidatos": 2
-    },
     "gallina": {
      "precio": 11.9,
      "unidad": "kilo",
@@ -510,21 +501,21 @@
      "item": "Bisteck de Tapa Nacional x kg",
      "url": "https://www.metro.pe/bisteck-de-tapa-nacional-en-bandeja-x-kg-390616-2/p",
      "oferta": false,
-     "candidatos": 9
+     "candidatos": 10
     },
     "huevo": {
      "precio": 7.2,
      "unidad": "kilo",
-     "mediana": 12.11,
+     "mediana": 11.89,
      "item": "Huevos Rosados Avivel 90un",
      "url": "https://www.metro.pe/huevos-rosados-avivel-90un-1025079/p",
      "oferta": true,
-     "candidatos": 15
+     "candidatos": 16
     },
     "jurel": {
-     "precio": 21.9,
+     "precio": 23.9,
      "unidad": "kilo",
-     "mediana": 21.9,
+     "mediana": 23.9,
      "item": "Jurel Entero x kg",
      "url": "https://www.metro.pe/jurel-entero-x-kg-5893/p",
      "oferta": true,
@@ -630,7 +621,9 @@
      "candidatos": 4
     }
    },
-   "sin_precio": []
+   "sin_precio": [
+    "pollo"
+   ]
   },
   "wong": {
    "nombre": "Wong",
@@ -665,28 +658,28 @@
     "papa-amarilla": {
      "precio": 5.4,
      "unidad": "kilo",
-     "mediana": 7.99,
+     "mediana": 6.7,
      "item": "Papa Amarilla Cocktail Comcen 1kg",
      "url": "https://www.wong.pe/papa-amarilla-cocktail-comcen-1kg-774134-2/p",
      "oferta": false,
-     "candidatos": 3
+     "candidatos": 2
     },
     "papa-blanca": {
      "precio": 3.69,
      "unidad": "kilo",
-     "mediana": 7.2,
+     "mediana": 7.45,
      "item": "Papa Blanca Cocktail x kg",
      "url": "https://www.wong.pe/papa-blanca-cocktail-x-kg-20795/p",
      "oferta": false,
      "candidatos": 4
     },
     "aji": {
-     "precio": 15.99,
+     "precio": 16.63,
      "unidad": "kilo",
-     "mediana": 16.31,
-     "item": "Ají Amarillo x kg",
-     "url": "https://www.wong.pe/aji-amarillo-x-kg-3995/p",
-     "oferta": true,
+     "mediana": 18.81,
+     "item": "Ají Amarillo Meza 300g",
+     "url": "https://www.wong.pe/aji-amarillo-meza-300g-1044384/p",
+     "oferta": false,
      "candidatos": 2
     },
     "zapallo": {
@@ -699,22 +692,22 @@
      "candidatos": 1
     },
     "choclo": {
-     "precio": 1.49,
+     "precio": 4.3,
      "unidad": "unidad",
      "mediana": 4.3,
-     "item": "Choclo Imperial x unid",
-     "url": "https://www.wong.pe/choclo-imperial-x-unid-390334-2-2/p",
-     "oferta": true,
+     "item": "Choclo Serrano x unid",
+     "url": "https://www.wong.pe/choclo-serrano-x-unid-117222-2/p",
+     "oferta": false,
      "candidatos": 3
     },
     "camote": {
      "precio": 3.59,
      "unidad": "kilo",
-     "mediana": 4.09,
+     "mediana": 4.19,
      "item": "Camote Amarillo x kg",
      "url": "https://www.wong.pe/camote-amarillo-x-kg-4008/p",
      "oferta": false,
-     "candidatos": 8
+     "candidatos": 7
     },
     "zanahoria": {
      "precio": 9.99,
@@ -759,7 +752,7 @@
      "item": "Manzana Rayada Wong x kg",
      "url": "https://www.wong.pe/manzana-rayada-wong-x-kg-3922/p",
      "oferta": true,
-     "candidatos": 10
+     "candidatos": 9
     },
     "mandarina": {
      "precio": 5.49,
@@ -818,29 +811,20 @@
     "carne": {
      "precio": 40.9,
      "unidad": "kilo",
-     "mediana": 58.4,
+     "mediana": 57.05,
      "item": "Bisteck de Paleta Nacional x kg",
      "url": "https://www.wong.pe/bisteck-de-paleta-nacional-x-kg-3-2/p",
      "oferta": true,
      "candidatos": 14
     },
     "huevo": {
-     "precio": 8.78,
+     "precio": 9.39,
      "unidad": "kilo",
-     "mediana": 18.33,
-     "item": "Huevos Pardos Wong Bandeja 15 Unid",
-     "url": "https://www.wong.pe/huevos-pardos-wong-bandeja-15-unid-2-2/p",
+     "mediana": 15.92,
+     "item": "Huevos Clásicos Pardos La Calera 30un",
+     "url": "https://www.wong.pe/huevos-clasicos-pardos-la-calera-30un-2-2/p",
      "oferta": true,
-     "candidatos": 13
-    },
-    "jurel": {
-     "precio": 27.9,
-     "unidad": "kilo",
-     "mediana": 27.9,
-     "item": "Jurel Entero x kg",
-     "url": "https://www.wong.pe/jurel-entero-x-kg-5893/p",
-     "oferta": false,
-     "candidatos": 1
+     "candidatos": 12
     },
     "arroz": {
      "precio": 3.7,
@@ -936,6 +920,7 @@
    "sin_precio": [
     "ajo",
     "pollo",
+    "jurel",
     "frejol"
    ]
   }
