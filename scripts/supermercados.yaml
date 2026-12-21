@@ -17,8 +17,11 @@ cadenas:
 #   unidad:     kilo | litro | lata | unidad  (como lo muestra Acuánto)
 #   categoria:  palabras que deben aparecer en alguna categoría del producto (sin tildes)
 #   incluir:    expresión regular que debe cumplir el nombre (sin tildes, minúsculas)
+#   De los que pasan, se toma el producto común de la tienda (el nombre más simple, como "Papa Blanca Metro x kg"),
+#   no la variedad más barata (como "Papa Blanca Cocktail").
 #   excluir:    expresión regular que descarta el producto
-#   rango:      precio plausible por unidad [mín, máx]; fuera de rango se descarta
+#   rango:      [mín, máx] por unidad. Solo se usa el mínimo (un precio muy bajo suele ser un error al leer el tamaño);
+#               el máximo queda como referencia y no descarta nada, porque en escasez el precio sube de verdad.
 #   kg_por_unidad: para convertir "15un" o "x unidad" a kilos (huevos, choclo, piña)
 canasta:
   limon:         { buscar: "limon",          unidad: kilo,   categoria: [fruta, verdura], incluir: "^limon (acido|sutil|criollo)?", excluir: "tahiti|deshidrat|jugo|zumo", rango: [1, 20] }
