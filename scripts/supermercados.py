@@ -158,6 +158,7 @@ class Resultado:
     unidad: str
     precio: float | None = None
     mediana: float | None = None
+    minimo: float | None = None
     item: str = ""
     url: str = ""
     oferta: bool = False
@@ -165,13 +166,35 @@ class Resultado:
     descartados: dict[str, int] = field(default_factory=dict)
 
 
-def elegir(producto: str, regla: dict, items: list[Item]) -> Resultado:
-    """Filtra por categoría, nombre, stock y rango; se queda con el precio por unidad más bajo."""
+# Palabras que no cambian qué producto es: tiendas, marcas propias, medidas y empaque.
+_NO_DISTINGUEN = set("""
+    metro wong plaza vea plazavea tottus bells cuisine co cuisine&co valle norte economax precio uno
+    x por kg kilo kilos g gr grs gramos l lt lts litro litros ml un und unid unidad unidades aprox
+    granel peso variable de del la el y
+""".split())
+
+
+def extras(nombre: str, inc: re.Pattern | None, marca: str) -> int:
+    """Cuántas palabras le agrega el nombre al producto base: "Papa Blanca Metro x kg" → 0, "Papa Blanca Cocktail x kg" → 1."""
+    n = norm(nombre)
+    if inc:
+        m = inc.search(n)
+        if m:
+            n = n[:m.start()] + " " + n[m.end():]
+    quitar = _NO_DISTINGUEN | set(norm(marca).split())
+    palabras = re.findall(r"[a-z]+", n)
+    return sum(1 for w in palabras if len(w) > 1 and w not in quitar)
+
+
+def elegir(producto: str, regla: dict, items: list[Item], tienda: str = "") -> Resultado:
+    """Filtra por categoría, nombre, stock y precio mínimo; se queda con el precio que la tienda publica
+    para el producto común (el de nombre más simple, p. ej. "Papa Blanca Metro x kg" antes que "Papa Blanca Cocktail").
+    Si hay varios igual de simples, prefiere el de la marca de la tienda y luego toma el del medio. No descarta precios altos: en escasez el precio sube de verdad."""
     res = Resultado(producto=producto, unidad=regla.get("unidad", "kilo"))
     inc = re.compile(regla["incluir"]) if regla.get("incluir") else None
     exc = re.compile(regla["excluir"]) if regla.get("excluir") else None
     cats = [norm(c) for c in regla.get("categoria", [])]
-    lo, hi = regla.get("rango", [0, 10**6])
+    lo = regla.get("rango", [0])[0]  # solo el mínimo: un precio muy bajo suele ser un error al leer el tamaño
     validos: list[tuple[float, Item]] = []
     motivo = lambda m: res.descartados.__setitem__(m, res.descartados.get(m, 0) + 1)  # noqa: E731
     for it in items:
@@ -187,16 +210,22 @@ def elegir(producto: str, regla: dict, items: list[Item]) -> Resultado:
         pu = precio_por_unidad(asdict(it), regla)
         if pu is None:
             motivo("sin_tamano"); continue
-        if not lo <= pu <= hi:
-            motivo("fuera_de_rango"); continue
+        if pu < lo:
+            motivo("bajo_minimo"); continue
         validos.append((round(pu, 2), it))
     res.candidatos = len(validos)
     if validos:
         validos.sort(key=lambda x: x[0])
-        pu, it = validos[0]
+        propia = norm(tienda)
+        rango_de = lambda it: (extras(it.nombre, inc, it.marca),  # noqa: E731
+                               0 if propia and propia in norm(it.marca + " " + it.nombre) else 1)
+        mejor = min(rango_de(it) for _, it in validos)
+        comunes = [(v, it) for v, it in validos if rango_de(it) == mejor]
+        pu, it = comunes[(len(comunes) - 1) // 2]   # el del medio (el más barato de los dos del medio si son pares)
         res.precio, res.item, res.url = pu, it.nombre, it.url
         res.oferta = it.precio < it.precio_lista - 0.009
         res.mediana = round(statistics.median(v for v, _ in validos), 2)
+        res.minimo = validos[0][0]
     return res
 
 
@@ -275,11 +304,11 @@ def recolectar(config: dict, cadenas: list[str] | None = None, productos: list[s
             except (urllib.error.URLError, TimeoutError, json.JSONDecodeError, OSError) as exc:
                 log(f"    {pid}: error de consulta ({exc}); se sigue con el siguiente")
                 faltan.append(pid); continue
-            r = elegir(pid, regla, items)
+            r = elegir(pid, regla, items, cad["nombre"])
             if r.precio is None:
                 faltan.append(pid); continue
-            precios[pid] = {"precio": r.precio, "unidad": r.unidad, "mediana": r.mediana, "item": r.item, "url": r.url,
-                            "oferta": r.oferta, "candidatos": r.candidatos}
+            precios[pid] = {"precio": r.precio, "unidad": r.unidad, "mediana": r.mediana, "minimo": r.minimo, "item": r.item,
+                            "url": r.url, "oferta": r.oferta, "candidatos": r.candidatos}
         salida["cadenas"][cid] = {"nombre": cad["nombre"], "precios": precios, "sin_precio": faltan}
         log(f"    con precio: {len(precios)} · sin precio: {len(faltan)}")
     return salida
