@@ -36,7 +36,7 @@ canasta:
   zanahoria:     { buscar: "zanahoria",      unidad: kilo,   categoria: [fruta, verdura], incluir: "^zanahoria", excluir: "baby|rallada|congelad", rango: [0.8, 10] }
   arveja:        { buscar: "arveja",   unidad: kilo,   categoria: [fruta, verdura], incluir: "^arveja", excluir: "lata|partida|seca|congel", rango: [2, 25] }
   olluco:        { buscar: "olluco",         unidad: kilo,   categoria: [fruta, verdura], incluir: "^olluco", excluir: "picado|congelad|conserva", rango: [1.5, 15] }
-  ajo:           { buscar: "ajo",            unidad: kilo,   categoria: [fruta, verdura], incluir: "^ajo", excluir: "molido|pasta|polvo|sal|aceite", rango: [4, 45] }
+  ajo:           { buscar: "ajo",            unidad: kilo,   categoria: [fruta, verdura], incluir: "^ajo", excluir: "molido|pasta|polvo|sal|aceite|picado|pelado|crema", rango: [4, 45] }
   platano:       { buscar: "platano", unidad: kilo,  categoria: [fruta],          incluir: "^platano (de )?seda", excluir: "chips|frito", rango: [1, 12] }
   manzana:       { buscar: "manzana",        unidad: kilo,   categoria: [fruta],          incluir: "^manzana", excluir: "jugo|compota|vinagre", rango: [1.5, 18] }
   mandarina:     { buscar: "mandarina",      unidad: kilo,   categoria: [fruta],          incluir: "^mandarina", excluir: "jugo", rango: [1.5, 15] }
@@ -44,9 +44,9 @@ canasta:
   papaya:        { buscar: "papaya",         unidad: kilo,   categoria: [fruta],          incluir: "^papaya", excluir: "jugo|picada", rango: [1, 12] }
   pina:          { buscar: "pina",           unidad: kilo,   categoria: [fruta],          incluir: "^pina", excluir: "jugo|lata|almibar|picada", rango: [1, 12], kg_por_unidad: 1.5 }
   maracuya:      { buscar: "maracuya",       unidad: kilo,   categoria: [fruta],          incluir: "^maracuya", excluir: "jugo|pulpa|nectar", rango: [1.5, 20] }
-  pollo:         { buscar: "pollo",   unidad: kilo,   categoria: [pollo, ave, carne], incluir: "^pollo entero", excluir: "rostizado|horneado|apanado", rango: [5, 25] }
+  pollo:         { buscar: "pollo",   unidad: kilo,   categoria: [pollo, ave, carne], incluir: "^pollo entero", excluir: "rostizado|horneado|apanado|sabor|marinad|brasa", rango: [5, 25] }
   gallina:       { buscar: "gallina",        unidad: kilo,   categoria: [pollo, ave, carne], incluir: "^gallina", excluir: "caldo|cubito", rango: [6, 35] }
-  carne:         { buscar: "bistec",  unidad: kilo,   categoria: [carne, res, vacuno], incluir: "^bistec", excluir: "pollo|cerdo|apanado", rango: [15, 80] }
+  carne:         { buscar: "bistec",  unidad: kilo,   categoria: [carne, res, vacuno], incluir: "^bistec", excluir: "pollo|cerdo|apanado|premium|angus|importad", rango: [15, 80] }
   huevo:         { buscar: "huevos",         unidad: kilo,   categoria: [huevo],          incluir: "^huevos? (pardos?|rosados?|blancos?)?", excluir: "codorniz|chocolate|pascua", rango: [4, 22], kg_por_unidad: 0.06 }
   jurel:         { buscar: "jurel",          unidad: kilo,   categoria: [pescado, marisco], incluir: "^jurel", excluir: "lata|conserva|filete en", rango: [4, 30] }
   arroz:         { buscar: "arroz",    unidad: kilo,   categoria: [arroz, abarrote], incluir: "^arroz (extra|superior|anejo)", excluir: "olla|integral|chaufa|preparado|harina", rango: [2.5, 12] }
@@ -54,7 +54,7 @@ canasta:
   frejol:        { buscar: "frejol",         unidad: kilo,   categoria: [menestra, abarrote], incluir: "^frejol (canario|panamito|bayo)?", excluir: "lata|cocido|harina|sopa", rango: [4, 25] }
   fideos:        { buscar: "tallarin", unidad: kilo,   categoria: [fideo, pasta, abarrote], incluir: "^(fideos?|tallarin)", excluir: "instantaneo|ramen|sopa", rango: [3, 20] }
   quinua:        { buscar: "quinua",         unidad: kilo,   categoria: [cereal, menestra, abarrote, grano], incluir: "^quinua", excluir: "hojuela|harina|galleta|barra|pop|bebida|avena|mezcla|instantane", rango: [6, 45] }
-  avena:         { buscar: "avena",          unidad: kilo,   categoria: [cereal, abarrote, desayuno, avena], incluir: "^avena", excluir: "galleta|barra|bebida|liquida|con leche|granola|sachet|polvo|chocolate", rango: [4, 30] }
+  avena:         { buscar: "avena",          unidad: kilo,   categoria: [cereal, abarrote, desayuno, avena], incluir: "^avena", excluir: "galleta|barra|bebida|liquida|con leche|granola|sachet|polvo|chocolate|maca|kiwicha|quinua|sabor", rango: [4, 30] }
   maiz-morado:   { buscar: "morado",    unidad: kilo,   categoria: [abarrote, cereal, grano, fruta, verdura], incluir: "^maiz morado", excluir: "chicha|refresco|mazamorra|bebida", rango: [3, 25] }
   azucar:        { buscar: "azucar",   unidad: kilo,   categoria: [azucar, endulzante, abarrote], incluir: "^azucar rubia", excluir: "impalpable|light|stevia", rango: [2.5, 10] }
   aceite:        { buscar: "aceite", unidad: litro,  categoria: [aceite, abarrote], incluir: "^aceite (vegetal|de soya|de girasol)", excluir: "oliva|sesamo|coco|spray|motor", rango: [5, 25] }
