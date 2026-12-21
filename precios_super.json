@@ -1,6 +1,6 @@
 {
  "fecha": "2026-12-20",
- "generado": "2026-12-20T20:21-05:00",
+ "generado": "2026-12-20T20:32-05:00",
  "fuente": "Catálogo online público de cada supermercado (VTEX)",
  "cadenas": {
   "plazavea": {
@@ -167,14 +167,14 @@
      "candidatos": 10
     },
     "pollo": {
-     "precio": 16.9,
+     "precio": 8.9,
      "unidad": "kilo",
-     "mediana": 12.9,
+     "mediana": 8.9,
      "minimo": 8.9,
-     "item": "Pollo Entero Sabor Leña REDONDOS 1kg",
-     "url": "https://www.plazavea.com.pe/pollo-entero-sabor-lena-redondos-1kg-20189496/p",
+     "item": "Pollo Entero Fresco con Menudencia x kg",
+     "url": "https://www.plazavea.com.pe/pollo-entero-fresco-con-menudencia-x-kg-135484/p",
      "oferta": false,
-     "candidatos": 2
+     "candidatos": 1
     },
     "gallina": {
      "precio": 7.5,
@@ -259,12 +259,12 @@
     "avena": {
      "precio": 9.9,
      "unidad": "kilo",
-     "mediana": 16.8,
+     "mediana": 16.7,
      "minimo": 9.19,
      "item": "Avena GRANO DE ORO Bolsa 1Kg",
      "url": "https://www.plazavea.com.pe/avena-grano-de-oro-bolsa-1kg/p",
      "oferta": true,
-     "candidatos": 41
+     "candidatos": 32
     },
     "maiz-morado": {
      "precio": 11.99,
@@ -451,12 +451,12 @@
     "ajo": {
      "precio": 20.79,
      "unidad": "kilo",
-     "mediana": 76.67,
+     "mediana": 20.79,
      "minimo": 20.79,
      "item": "Ajos sin Pelar x kg",
      "url": "https://www.metro.pe/ajos-sin-pelar-x-kg-2/p",
      "oferta": false,
-     "candidatos": 5
+     "candidatos": 1
     },
     "platano": {
      "precio": 2.89,
@@ -531,12 +531,12 @@
     "pollo": {
      "precio": 12.5,
      "unidad": "kilo",
-     "mediana": 12.5,
+     "mediana": 10.7,
      "minimo": 8.9,
      "item": "Pollo Entero Light  x kg",
      "url": "https://www.metro.pe/pollo-entero-light-x-kg/p",
      "oferta": false,
-     "candidatos": 3
+     "candidatos": 2
     },
     "gallina": {
      "precio": 11.9,
@@ -556,7 +556,7 @@
      "item": "Bisteck de Paleta Nacional x kg",
      "url": "https://www.metro.pe/bisteck-de-paleta-nacional-x-kg-109121/p",
      "oferta": false,
-     "candidatos": 10
+     "candidatos": 9
     },
     "huevo": {
      "precio": 9.83,
@@ -631,12 +631,12 @@
     "avena": {
      "precio": 9.6,
      "unidad": "kilo",
-     "mediana": 17.0,
+     "mediana": 14.15,
      "minimo": 9.6,
      "item": "Avena Grano de Oro 500g",
      "url": "https://www.metro.pe/avena-grano-de-oro-x-500gr/p",
      "oferta": true,
-     "candidatos": 21
+     "candidatos": 14
     },
     "maiz-morado": {
      "precio": 17.79,
@@ -814,16 +814,6 @@
      "oferta": false,
      "candidatos": 1
     },
-    "ajo": {
-     "precio": 96.0,
-     "unidad": "kilo",
-     "mediana": 86.34,
-     "minimo": 62.0,
-     "item": "Ajo Picado Wong 250g",
-     "url": "https://www.wong.pe/ajo-picado-wong-250g-158741/p",
-     "oferta": false,
-     "candidatos": 4
-    },
     "platano": {
      "precio": 4.19,
      "unidad": "kilo",
@@ -905,14 +895,14 @@
      "candidatos": 1
     },
     "carne": {
-     "precio": 61.2,
+     "precio": 66.5,
      "unidad": "kilo",
-     "mediana": 57.05,
+     "mediana": 44.9,
      "minimo": 40.9,
-     "item": "Bisteck de Paleta Wong Premium x kg",
-     "url": "https://www.wong.pe/bisteck-de-paleta-wong-premium-x-kg-487140/p",
-     "oferta": true,
-     "candidatos": 14
+     "item": "Bisteck de Paleta de Ternero Wong x kg",
+     "url": "https://www.wong.pe/bisteck-de-paleta-de-ternero-wong-x-kg-2-2/p",
+     "oferta": false,
+     "candidatos": 11
     },
     "huevo": {
      "precio": 9.94,
@@ -975,14 +965,14 @@
      "candidatos": 18
     },
     "avena": {
-     "precio": 16.33,
+     "precio": 14.6,
      "unidad": "kilo",
-     "mediana": 17.0,
+     "mediana": 14.6,
      "minimo": 9.8,
-     "item": "Avena Maca Cuisine & Co 300g",
-     "url": "https://www.wong.pe/avena-maca-cuisine-co-300g-891744-2/p",
+     "item": "Avena Tradicional Santa Catalina 1kg",
+     "url": "https://www.wong.pe/avena-tradicional-santa-catalina-1kg-1079999/p",
      "oferta": false,
-     "candidatos": 17
+     "candidatos": 11
     },
     "maiz-morado": {
      "precio": 12.99,
@@ -1036,6 +1026,7 @@
     }
    },
    "sin_precio": [
+    "ajo",
     "pollo",
     "jurel"
    ]
